@@ -319,6 +319,7 @@
 <!-- Language Toggle -->
 <div class="lang-bar">
   <button class="lang-btn active" onclick="setLang('en')" id="btn-en">English</button>
+  <button class="lang-btn" onclick="setLang('de')" id="btn-de">Deutsch</button>
   <button class="lang-btn" onclick="setLang('ja')" id="btn-ja">日本語</button>
   <button class="lang-btn" onclick="setLang('zh-Hant')" id="btn-zh-Hant">繁體中文</button>
 </div>
@@ -328,6 +329,7 @@
   <div class="logo-mark">📒</div>
   <h1>Briven</h1>
   <p class="subtitle" lang-block="en" id="hd-en">Privacy Policy</p>
+  <p class="subtitle" lang-block="de" id="hd-de">Datenschutzerklärung</p>
   <p class="subtitle" lang-block="ja" id="hd-ja">プライバシーポリシー</p>
   <p class="subtitle" lang-block="zh-Hant" id="hd-zh-Hant">隱私權政策</p>
 </header>
@@ -578,6 +580,253 @@
 
 </main>
 </div><!-- /content-en -->
+
+<!-- ══════════════════════════════════════════════
+     GERMAN VERSION
+══════════════════════════════════════════════ -->
+<div lang-block="de" id="content-de">
+<main class="container">
+
+  <div class="meta-badge">
+    <span class="dot"></span>
+    Zuletzt aktualisiert: 28. Oktober 2026 &nbsp;·&nbsp; Gültig ab: 28. Oktober 2026
+  </div>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <h2>1. Überblick</h2>
+    </div>
+    <p><strong>Briven</strong> („die App“) ist ein Haushaltsbuch für iOS zum selbst Eintragen – ohne Bankanbindung, ohne CSV/OFX-Import, ohne Konto. Du trägst deine Einnahmequellen, Abos und Ausgaben selbst ein, und Briven macht daraus ein klares Monatsbild.</p>
+    <div class="highlight">Briven ist eine <strong>Privacy-First</strong>-App. Deine Finanzdaten werden auf deinem Gerät gespeichert und, wenn du willst, nur mit deiner eigenen privaten Apple iCloud synchronisiert. Wir betreiben keinen Backend-Server und können deine Einnahmen, Ausgaben oder Abos nicht sehen. Anonyme, zusammengefasste Nutzungsstatistiken helfen uns, die App zu verbessern – niemals deine Finanzdaten.</div>
+    <p>Mit der Installation oder Nutzung der App stimmst du dieser Datenschutzerklärung zu. Wenn du nicht zustimmst, nutze die App bitte nicht weiter.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">📊</div>
+      <h2>2. Welche Daten wir erheben</h2>
+    </div>
+    <p>Die folgenden Informationen werden von der App erhoben oder verarbeitet.</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Datenart</th>
+          <th>Zweck</th>
+          <th>Speicherort</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Finanzdaten</strong><br>Einnahmequellen, Abos, Ausgaben, Sparziele, Kategorien, Zahlungsarten, Budgeteinstellungen – alles von dir selbst eingetragen</td>
+          <td>Kernfunktionen der App</td>
+          <td><span class="tag tag-local">Nur auf dem Gerät</span></td>
+        </tr>
+        <tr>
+          <td><strong>iCloud-Synchronisierungsdaten</strong><br>Dieselben Finanzdaten, synchronisiert zwischen deinen eigenen Apple-Geräten</td>
+          <td>Synchronisierung zwischen Geräten (kostenlos)</td>
+          <td><span class="tag tag-icloud">Apple iCloud *</span></td>
+        </tr>
+        <tr>
+          <td><strong>Face ID / Touch ID</strong><br>Optionale Authentifizierung für die App-Sperre</td>
+          <td>App-Sperre</td>
+          <td><span class="tag tag-no">Nicht erhoben – nur auf dem Gerät</span></td>
+        </tr>
+        <tr>
+          <td><strong>Kaufstatus</strong><br>Ob du den optionalen Einmalkauf Briven Lifetime besitzt, von Apple bestätigt</td>
+          <td>Freischalten kostenpflichtiger Funktionen</td>
+          <td><span class="tag tag-icloud">Apple App Store</span></td>
+        </tr>
+        <tr>
+          <td><strong>Exportierte Dateien</strong><br>CSV-/PDF-Dateien, die du aus deinen Ausgaben erstellst</td>
+          <td>Datenexport (optional)</td>
+          <td><span class="tag tag-local">Gerät – nur dorthin geteilt, wohin du willst</span></td>
+        </tr>
+        <tr>
+          <td><strong>Anonyme Nutzungsstatistiken</strong><br>App-Starts, Sitzungen, Absturzdiagnosen (keine personenbezogenen Daten)</td>
+          <td>Verbesserung der App</td>
+          <td><span class="tag tag-third">Firebase Analytics / Crashlytics</span></td>
+        </tr>
+        <tr>
+          <td><strong>Standortdaten</strong></td>
+          <td>Nicht erhoben</td>
+          <td><span class="tag tag-no">Nicht erhoben</span></td>
+        </tr>
+        <tr>
+          <td><strong>Konto / Login</strong></td>
+          <td>Nicht erhoben</td>
+          <td><span class="tag tag-no">Nicht erhoben</span></td>
+        </tr>
+        <tr>
+          <td><strong>Bankzugangsdaten / Bankanbindung</strong></td>
+          <td>Nicht zutreffend</td>
+          <td><span class="tag tag-no">Wird nie abgefragt</span></td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin-top:12px; font-size:13px; color:var(--muted);">* Nur wenn du auf deinem Gerät bei iCloud angemeldet bist. Die Synchronisierung läuft direkt zwischen deinen Geräten und Apples privater CloudKit-Datenbank – der Entwickler der App erhält nie eine Kopie deiner Daten.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">🔥</div>
+      <h2>3. Firebase Analytics &amp; Crashlytics</h2>
+    </div>
+    <p>Briven nutzt <strong>Firebase Analytics</strong> und <strong>Firebase Crashlytics</strong> (Google LLC), um zu verstehen, wie die App genutzt wird, und um Abstürze zu analysieren.</p>
+    <p>Diese Dienste erheben nur anonyme, zusammengefasste Daten, zum Beispiel:</p>
+    <ul>
+      <li>Wie oft die App geöffnet wird und wie lange Sitzungen dauern</li>
+      <li>Standardereignisse, die Firebase automatisch erfasst (z. B. erster Start, App-Updates) – die App sendet keine eigenen Ereignisse darüber, was du in ihr tust</li>
+      <li>Gerätetyp, Betriebssystem- und App-Version</li>
+      <li>Absturzprotokolle und Stacktraces</li>
+      <li>Land/Region (aus der IP-Adresse abgeleitet, nicht per GPS)</li>
+    </ul>
+    <div class="highlight">Firebase erhält niemals deine Einnahmen, Ausgaben, Abos, Kategorien oder andere Finanzdaten, die du einträgst – diese Daten verlassen nie dein Gerät oder deine eigene iCloud. Nutzungsdaten dienen ausschließlich der Stabilität und Weiterentwicklung der App und werden weder verkauft noch für Werbung verwendet.</div>
+    <p>Wie Firebase mit Daten umgeht, erfährst du in der <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Firebase</a>.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">💳</div>
+      <h2>4. In-App-Kauf (Apple)</h2>
+    </div>
+    <p>Briven bietet einen optionalen Einmalkauf namens <strong>Briven Lifetime</strong> an – kein Abo. Der Kauf wird vollständig von Apple über den App Store abgewickelt.</p>
+    <div class="highlight">Wir erhalten nie deinen Namen, deine E-Mail-Adresse oder Zahlungsdaten. Ob du den Kauf besitzt, prüft die App mit Apples StoreKit-Framework auf deinem Gerät; auch das Wiederherstellen läuft über Apple. Es ist kein Kaufdienst eines Drittanbieters beteiligt.</div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">🎯</div>
+      <h2>5. Wofür wir Daten verwenden</h2>
+    </div>
+    <p>Erhobene Informationen werden ausschließlich für folgende Zwecke verwendet.</p>
+    <ul>
+      <li><strong>App-Funktionen:</strong> Erfassen deiner Einnahmen, Abos, Ausgaben und Sparziele und deren Aufbereitung zu Monatsübersichten und Berichten</li>
+      <li><strong>Synchronisierung zwischen Geräten:</strong> Abgleich deiner Finanzdaten zwischen deinen eigenen Apple-Geräten über iCloud</li>
+      <li><strong>App-Sperre:</strong> Lokale Prüfung von Face ID/Touch ID, um den Zugriff auf die App zu schützen</li>
+      <li><strong>Käufe:</strong> Prüfen und Wiederherstellen deines optionalen Kaufs Briven Lifetime über Apple</li>
+      <li><strong>Datenexport:</strong> Erstellen einer CSV- oder PDF-Datei auf deinem Gerät, nur wenn du auf „Exportieren“ tippst; die Datei geht nur dorthin, wo du sie im Teilen-Menü hinschickst, und die temporäre Kopie wird danach gelöscht</li>
+      <li><strong>Widgets &amp; Kontrollzentrum:</strong> Sie öffnen nur die App mit einer neuen Ausgabe – sie lesen oder zeigen keine Finanzdaten an</li>
+      <li><strong>Verbesserung:</strong> Verstehen, wie oft die App genutzt wird, und Analyse von Abstürzen über Firebase für die Weiterentwicklung</li>
+    </ul>
+    <p>Wir verkaufen oder teilen deine Finanz- oder Nutzungsdaten nicht zu Marketingzwecken mit Dritten.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">🔗</div>
+      <h2>6. Dienste von Drittanbietern</h2>
+    </div>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Dienst</th>
+          <th>Zweck</th>
+          <th>Datenschutzerklärung</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Firebase Analytics</strong></td>
+          <td>Anonyme Nutzungsstatistiken zur Verbesserung der App</td>
+          <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Ansehen →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Firebase Crashlytics</strong></td>
+          <td>Absturzdiagnose</td>
+          <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Ansehen →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Apple iCloud (CloudKit)</strong></td>
+          <td>Kostenlose Synchronisierung deiner Finanzdaten zwischen Geräten (nur bei Anmeldung in iCloud)</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Ansehen →</a></td>
+        </tr>
+        <tr>
+          <td><strong>Apple App Store</strong></td>
+          <td>Vertrieb der App und optionaler In-App-Kauf</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Ansehen →</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">🗂️</div>
+      <h2>7. Speicherdauer &amp; Löschung</h2>
+    </div>
+    <ul>
+      <li><strong>Finanzdaten (lokal):</strong> Auf deinem Gerät gespeichert und beim Löschen der App dauerhaft entfernt.</li>
+      <li><strong>Finanzdaten (iCloud):</strong> Wenn du die iCloud-Synchronisierung nutzt, entfernt das Löschen der App auf einem Gerät nicht deine private iCloud-Kopie – bei erneuter Installation wird sie wiederhergestellt. Um sie zu entfernen, lösche deine Einträge in der App, bevor du sie deinstallierst, oder sieh unter <em>iOS-Einstellungen → [dein Name] → iCloud → Accountspeicher verwalten</em> nach. Da diese Daten in deiner eigenen privaten iCloud liegen, können wir nicht auf sie zugreifen oder sie für dich löschen – per E-Mail helfen wir dir aber gern weiter.</li>
+      <li><strong>Kaufdaten:</strong> Werden von Apple verwaltet. Wir speichern keine eigenen Kaufdaten.</li>
+      <li><strong>Exportierte Dateien:</strong> Geteilte Dateien liegen in deiner Hand. Die App löscht ihre temporäre Kopie, sobald das Teilen-Menü geschlossen wird.</li>
+      <li><strong>Nutzungsdaten:</strong> Firebase Analytics und Crashlytics speichern zusammengefasste, anonyme Ereignis- und Absturzdaten gemäß den Aufbewahrungsrichtlinien von Google.</li>
+    </ul>
+    <p>Wir halten keine Kopie deiner Finanzdaten auf einem Server, den wir betreiben. Wenn du die iCloud-Synchronisierung nicht nutzt, reicht das Löschen der App, um alle deine Daten vollständig zu entfernen.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">⚖️</div>
+      <h2>8. Deine Rechte</h2>
+    </div>
+    <p>Je nach deiner Region hast du unter anderem folgende Rechte.</p>
+    <ul>
+      <li><strong>Auskunftsrecht:</strong> Eine Kopie deiner personenbezogenen Daten anfordern</li>
+      <li><strong>Recht auf Berichtigung:</strong> Unrichtige Daten korrigieren lassen</li>
+      <li><strong>Recht auf Löschung:</strong> Die Löschung deiner Daten verlangen</li>
+      <li><strong>Recht auf Einschränkung:</strong> Eine Einschränkung der Verarbeitung verlangen</li>
+    </ul>
+    <p>Um deine Rechte auszuüben oder bei Fragen kontaktiere uns bitte unter der unten stehenden Adresse.</p>
+    <div class="highlight"><strong>Einwohner Kaliforniens (CCPA):</strong> Du hast das Recht, dem Verkauf personenbezogener Daten zu widersprechen. Wir verkaufen deine Daten nicht.</div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">👶</div>
+      <h2>9. Datenschutz bei Kindern</h2>
+    </div>
+    <p>Briven richtet sich nicht an Kinder unter 13 Jahren (USA) bzw. 16 Jahren (EU/EWR). Wir erheben wissentlich keine personenbezogenen Daten von Kindern.</p>
+    <p>Wenn du erfährst, dass ein Kind die App genutzt hat, kontaktiere uns bitte umgehend, damit wir die entsprechenden Daten löschen können.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">🔒</div>
+      <h2>10. Sicherheit</h2>
+    </div>
+    <p>Deine Finanzdaten werden mit Apples SwiftData-Framework gespeichert und durch die Dateisystemverschlüsselung des Geräts geschützt. Exportierte Dateien werden mit dem iOS-Datenschutz geschrieben und nach dem Teilen gelöscht.</p>
+    <p>Bei aktivierter iCloud-Synchronisierung werden die Daten gemäß Apples Verschlüsselungsrichtlinien – bei der Übertragung und im Ruhezustand – an Apples private CloudKit-Datenbank übertragen und dort gespeichert. Deine Daten werden niemals an unsere Server übertragen.</p>
+    <p>Bei aktivierter App-Sperre wird die Authentifizierung per Face ID / Touch ID vollständig von Apples LocalAuthentication-Framework und der Secure Enclave des Geräts übernommen – deine biometrischen Daten verlassen nie dein Gerät, und Briven hat keinen Zugriff darauf.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">🔄</div>
+      <h2>11. Änderungen dieser Erklärung</h2>
+    </div>
+    <p>Diese Erklärung kann aufgrund gesetzlicher Änderungen oder Weiterentwicklungen der App aktualisiert werden. Wesentliche Änderungen werden auf dieser Seite bekanntgegeben und das Datum „Zuletzt aktualisiert“ angepasst.</p>
+    <p>Änderungen gelten ab der Veröffentlichung auf dieser Seite. Wenn du die App danach weiter nutzt, gilt dies als Zustimmung zur aktualisierten Erklärung.</p>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div class="section-icon">✉️</div>
+      <h2>12. Kontakt</h2>
+    </div>
+    <p>Bei Fragen zu dieser Datenschutzerklärung oder zur Ausübung deiner Rechte melde dich gern.</p>
+    <div class="contact-card">
+      <span class="icon">📧</span>
+      <div>
+        <div class="label">E-Mail</div>
+        <div class="value">hoons.labs@gmail.com</div>
+      </div>
+    </div>
+    <p style="margin-top:16px; font-size:14px; color: var(--muted);">Wir antworten in der Regel innerhalb von 5 Werktagen.</p>
+  </section>
+
+</main>
+</div><!-- /content-de -->
 
 <!-- ══════════════════════════════════════════════
      JAPANESE VERSION
@@ -1076,14 +1325,15 @@
 <footer class="site-footer">
   <p>© 2026 Briven. All rights reserved.</p>
   <p style="margin-top:6px;">
-    <span id="footer-en">This policy is provided in English, Japanese, and Traditional Chinese. In case of conflict, the English version prevails.</span>
-    <span id="footer-ja" style="display:none;">本ポリシーは英語・日本語・繁体字中国語で提供されています。内容に相違がある場合は、英語版が優先されます。</span>
-    <span id="footer-zh-Hant" style="display:none;">本政策提供英文、日文與繁體中文版本。若內容有所出入，以英文版為準。</span>
+    <span id="footer-en">This policy is provided in English, German, Japanese, and Traditional Chinese. In case of conflict, the English version prevails.</span>
+    <span id="footer-de" style="display:none;">Diese Erklärung ist auf Englisch, Deutsch, Japanisch und traditionellem Chinesisch verfügbar. Bei Abweichungen gilt die englische Fassung.</span>
+    <span id="footer-ja" style="display:none;">本ポリシーは英語・ドイツ語・日本語・繁体字中国語で提供されています。内容に相違がある場合は、英語版が優先されます。</span>
+    <span id="footer-zh-Hant" style="display:none;">本政策提供英文、德文、日文與繁體中文版本。若內容有所出入，以英文版為準。</span>
   </p>
 </footer>
 
 <script>
-  const LANGS = ['en','ja','zh-Hant'];
+  const LANGS = ['en','de','ja','zh-Hant'];
 
   function setLang(lang) {
     document.querySelectorAll('[lang-block]').forEach(el => {
@@ -1093,6 +1343,7 @@
       document.getElementById('btn-' + l).classList.toggle('active', l === lang);
     });
     document.getElementById('footer-en').style.display = lang === 'en' ? '' : 'none';
+    document.getElementById('footer-de').style.display = lang === 'de' ? '' : 'none';
     document.getElementById('footer-ja').style.display = lang === 'ja' ? '' : 'none';
     document.getElementById('footer-zh-Hant').style.display = lang === 'zh-Hant' ? '' : 'none';
     document.documentElement.lang = lang;
@@ -1104,6 +1355,7 @@
     for (const raw of (navigator.languages || [navigator.language || 'en'])) {
       const l = raw.toLowerCase();
       if (l.startsWith('ja')) return 'ja';
+      if (l.startsWith('de')) return 'de';
       if (l.startsWith('zh') && (l.includes('hant') || l.endsWith('-tw') || l.endsWith('-hk') || l.endsWith('-mo'))) return 'zh-Hant';
       if (l.startsWith('en')) return 'en';
     }
