@@ -150,7 +150,7 @@
 
   <div class="meta-badge">
     <span class="dot"></span>
-    <span>Effective: October 29, 2026</span>
+    <span>Effective: December 1, 2026</span>
   </div>
 
   <section class="section">
@@ -177,7 +177,7 @@
           <td><span class="tag tag-local">Device only</span></td>
         </tr>
         <tr>
-          <td><strong>Anonymous Usage Events</strong><br>App open, screen views, and three in-app events: a locked look was previewed, a save with a locked look was attempted, Full Unlock was purchased (mechanism name and camera/import only)</td>
+          <td><strong>Anonymous Usage Events</strong><br>App open, screen views, three in-app events (a locked look was previewed, a save with a locked look was attempted, Full Unlock was purchased — mechanism name and camera/import only), and which app features were used, such as tone, look slots or the self-timer (feature name only, at most once per feature per launch)</td>
           <td>App quality &amp; stability improvement</td>
           <td><span class="tag tag-third">Firebase Analytics</span></td>
         </tr>
@@ -221,7 +221,7 @@
   <section class="section">
     <div class="section-header"><div class="section-icon">🔥</div><h2>4. Firebase Services</h2></div>
     <p>Chroia uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC) to understand app quality and stability.</p>
-    <p><strong>Firebase Analytics</strong> collects Firebase's default, automatically-gathered events (such as app opens and screen views) plus three anonymous in-app events used to understand how people try and unlock print processes: a locked print process was previewed, a save with a locked print process was attempted, and Full Unlock was purchased. These events carry only the print process name and whether the camera or photo import was used — never your photos, their contents, or any identifier of you.</p>
+    <p><strong>Firebase Analytics</strong> collects Firebase's default, automatically-gathered events (such as app opens and screen views) plus three anonymous in-app events used to understand how people try and unlock print processes: a locked print process was previewed, a save with a locked print process was attempted, and Full Unlock was purchased. It also records which app features were used (for example tone adjustment, look slots, the self-timer or the volume-button shutter), at most once per feature each time the App runs, so we can tell whether features are worth keeping. These events carry only the print process name, whether the camera or photo import was used, or the feature name — never your photos, their contents, your settings, or any identifier of you.</p>
     <div class="highlight">All advertising-related consent signals (<code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code>) are permanently set to <strong>denied</strong>. Chroia shows no ads, does no ad tracking, and never requests App Tracking Transparency permission.</div>
     <p><strong>Firebase Crashlytics</strong> collects the following only when the App crashes:</p>
     <ul>
