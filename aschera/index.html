@@ -150,7 +150,7 @@
 
   <div class="meta-badge">
     <span class="dot"></span>
-    <span>Effective: August 22, 2026 · Last updated: October 4, 2026</span>
+    <span>Effective: August 22, 2026 · Last updated: December 13, 2026</span>
   </div>
 
   <section class="section">
@@ -203,7 +203,7 @@
         </tr>
       </tbody>
     </table>
-    <p style="margin-top:12px; font-size:13px; color:var(--muted);">Note: Aschera never requests location permission and never reads GPS or device location sensors. Any location data attached to a photo comes solely from iOS's own system-level camera metadata behavior, entirely outside the App's control.</p>
+    <p style="margin-top:12px; font-size:13px; color:var(--muted);">Note: Aschera asks for location permission only if you turn on <strong>Save Location</strong> (Settings → Capture, off by default). When it is on, the App reads your location while you shoot and writes it into the saved photo (EXIF GPS and the Photos location) so it appears on the map in Photos. The location is stored only in your photos and is never sent off your device or to us. Turn Save Location off, or deny the permission, and no location is recorded.</p>
   </section>
 
   <section class="section">
@@ -221,7 +221,7 @@
   <section class="section">
     <div class="section-header"><div class="section-icon">🔥</div><h2>4. Firebase Services</h2></div>
     <p>Aschera uses <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong> (Google LLC) to understand app quality and stability.</p>
-    <p><strong>Firebase Analytics</strong> collects Firebase's default, automatically-gathered events (such as app opens and screen views) and a small set of anonymous in-app usage events — which screen led to the Full Access page, and which camera features (such as Looks, Lens Effects or manual controls) are used. These events contain no user ID, no purchase or payment information, no photos, and no text you type, and are not linked to your identity or your RevenueCat purchase record.</p>
+    <p><strong>Firebase Analytics</strong> collects Firebase's default, automatically-gathered events (such as app opens and screen views) and a small set of anonymous in-app usage events — which screen led to the Full Access page, and which camera features (such as Looks or Lens Effects) are used. These events contain no user ID, no purchase or payment information, no photos, and no text you type, and are not linked to your identity or your RevenueCat purchase record.</p>
     <div class="highlight">All advertising-related consent signals (<code>ad_storage</code>, <code>ad_user_data</code>, <code>ad_personalization</code>) are permanently set to <strong>denied</strong>. Aschera shows no ads, does no ad tracking, and never requests App Tracking Transparency permission.</div>
     <p><strong>Firebase Crashlytics</strong> collects the following only when the App crashes:</p>
     <ul>
